@@ -188,3 +188,7 @@ Use Postman to test the available endpoints.
 ## Work Logs
 
 Development progress is documented in [`docs/work-logs/`](docs/work-logs/).
+
+$env:JWT_SECRET="jAX4a24Aqp2aFYg4ExX2Y1Ovx3lsjNrwmU+vOwZIRbM"
+$env:DB_PASSWORD = '@Rohan24may'    
+.\mvnw.cmd spring-boot:run    
