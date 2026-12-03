@@ -199,9 +199,28 @@ public FilterRegistrationBean<JwtAuthenticationFilter> jwtFilterRegistration(
                     HttpMethod.DELETE,
                     "/api/tournaments/**"
                 ).hasRole("ORGANIZER")
-                // Organizer registration management
+// Organizer registration management
 .requestMatchers(
     HttpMethod.GET,
+    "/api/tournament-registrations",
+    "/api/tournament-registrations/**"
+).hasRole("ORGANIZER")
+
+.requestMatchers(
+    HttpMethod.POST,
+    "/api/tournament-registrations",
+    "/api/tournament-registrations/**"
+).hasRole("ORGANIZER")
+
+.requestMatchers(
+    HttpMethod.PUT,
+    "/api/tournament-registrations",
+    "/api/tournament-registrations/**"
+).hasRole("ORGANIZER")
+
+.requestMatchers(
+    HttpMethod.DELETE,
+    "/api/tournament-registrations",
     "/api/tournament-registrations/**"
 ).hasRole("ORGANIZER")
 
